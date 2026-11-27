@@ -1,0 +1,6 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
+pipecat-ai[webrtc]==1.17.0
+google-genai>=3.2.0,<4
+google-api-core>=2.19.0,<3
+python-dotenv>=1.0,<2.0
